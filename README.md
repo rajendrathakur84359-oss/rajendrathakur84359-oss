@@ -18,7 +18,7 @@ I am currently looking for a **fresher Data Analyst role** where I can apply my 
 |---|---|
 | **Spreadsheets** | Microsoft Excel — Pivot Tables, VLOOKUP/XLOOKUP, data cleaning, dashboards |
 | **Databases** | SQL — joins, aggregations, CTEs, window functions |
-| **Programming** | Python — Pandas, NumPy, Matplotlib, Seaborn |
+| **Programming** | Python — Pandas, NumPy |
 | **Visualisation** | Power BI — interactive dashboards and reports |
 
 ## Featured Projects
